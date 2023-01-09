@@ -6,7 +6,7 @@ This page contains the standard workflow for development and/or bug fixes for CM
 
     - Go to your fork's GitHub page, and select the "Pull requests" tab:
 
-    [[workflow_images/CAM_PR_tab_circle.png]]
+    [[workflow_images/CMCC_CM_PR.png]]
 
     - Create a new pull request using the "new pull request" button:
 
