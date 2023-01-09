@@ -12,7 +12,7 @@
     - [Checking out a tag or switching to a new tag](#checking-out-a-tag-or-switching-to-a-new-tag)
     - [Working with branches](#working-with-branches)
     - [Working with remotes](#working-with-remotes-upstream-repository-locations)
-* [Updating your branch to latest cam_development](#updating-your-branch-to-latest-cam_development)
+* [Updating your branch to latest cmcc-cm](#updating-your-branch-to-latest-cmcc-cm)
 * [Comparing differences using git diff](#comparing-differences-using-git-diff)
     - [Configuring and using a graphical difference tool](#configuring-and-using-a-graphical-difference-tool)
 
@@ -57,7 +57,7 @@ There are several stages in setting up your git and GitHub development environme
 
     If you will be pushing changes to GitHub (either to your own fork or to shared forks), or if you will be pulling changes from private repositories on GitHub, then it's worth the time to set up ssh keys for each machine you'll be using. By doing so, you won't have to enter your password when pushing to or pulling from GitHub.
 
-    See [https://help.github.com/articles/connecting-to-github-with-ssh](https://help.github.com/articles/connecting-to-github-with-ssh/) for instructions. After doing this, you can use the ssh form of GitHub URLs (e.g., `git@github.com:CMCC-Foundation/cam.git`) in place of the `https` form.
+    See [https://help.github.com/articles/connecting-to-github-with-ssh](https://help.github.com/articles/connecting-to-github-with-ssh/) for instructions. After doing this, you can use the ssh form of GitHub URLs (e.g., `git@github.com:CMCC-Foundation/cmcc-cm.git`) in place of the `https` form.
 
 3. Configure GitHub notifications (optional): It is important to keep track of activity on GitHub but there are ways to manage how you are notified.
     * **Controlling how you receive notifications**: Click on your profile picture in the upper-right of any GitHub page, then click on "Settings", and then on "Notifications". You will see several options, here are a few recommended settings:
@@ -204,9 +204,9 @@ git fetch --tags CMCC-Foundation
 You should see messages much like a new clone when you execute the `git fetch` command.
 Note that you can call the new remote anything, in this example we are calling it CMCC-Foundation.
 
-# Updating your branch to latest cam_development
+# Updating your branch to latest CMCC-CM
 
-Note that while this section explains how to update your local branch to the CMCC-Foundation/cam_development branch, the instructions can easily be generalized for any branch from any upstream remote.
+Note that while this section explains how to update your local branch to the CMCC-Foundation/cmcc-cm branch, the instructions can easily be generalized for any branch from any upstream remote.
 
 Before starting, you should have either:
 - A fresh clone of your fork with the branch you wish to update checked out (see [Create a new clone](https://github.com/CMCC-Foundation/CMCC-CM/wiki/git-and-GitHub#create-a-new-clone) and [Working with branches](https://github.com/CMCC-Foundation/CMCC-CM/wiki/git-and-GitHub#working-with-branches)).
@@ -217,7 +217,7 @@ Add the upstream remote, if you have not already done so (see [Adding remotes](h
 Merge the specific remote/branch into your branch.  In this example, it is CMCC-Foundation/cam_development
 ```
 git fetch CMCC-Foundation
-git merge CMCC-Foundation/cam_development
+git merge CMCC-Foundation/cmcc-cm
 ```
 
 # Comparing differences using git diff

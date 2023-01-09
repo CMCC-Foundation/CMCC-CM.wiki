@@ -12,10 +12,9 @@ This section contains the workflows to help anyone who is developing CMCC-CM or 
 ## git and GitHub resources
 The links below should help you to learn and use git. If you cannot find an answer to your question here, ask your question by opening a new issue with the 'type:question' label. Be sure to check the [FAQ](https://github.com/CMCC-Foundation/CMCC-CM/wiki/git-and-GitHub-FAQ) first!
 * [Getting started with git](https://github.com/CMCC-Foundation/CMCC-CM/wiki/git-and-GitHub#getting-started-with-git)
-* [Updating your login to a github token](https://github.com/CMCC-Foundation/CMCC-CM/wiki/Updating-your-login-to-a-github-token)
 * [How to set-up your git development environment](https://github.com/CMCC-Foundation/CMCC-CM/wiki/git-and-GitHub#how-to-set-up-your-git-development-environment)
 * [Working with clones and remotes](https://github.com/CMCC-Foundation/CMCC-CM/wiki/git-and-GitHub#working-with-clones)
-* [Updating your branch with cam_development](https://github.com/CMCC-Foundation/CMCC-CM/wiki/git-and-GitHub#updating-your-branch-to-latest-cam_development)
+* [Updating your branch with cmcc-cm](https://github.com/CMCC-Foundation/CMCC-CM/wiki/git-and-GitHub#updating-your-branch-to-latest-cam_development)
 
 ## Additional resources
 * [Model debugging techniques](https://github.com/CMCC-Foundation/CMCC-CM/wiki/CMCC_CM-debugging-techniques)
