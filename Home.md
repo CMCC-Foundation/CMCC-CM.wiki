@@ -6,8 +6,8 @@
 This section contains the workflows to help anyone who is developing CMCC-CM or one of its component models. It is meant to be an aid to making any change to the CMCC-CM code, build method, or configuration.
 - [Opening an issue to document your problem or plans](https://github.com/CMCC-Foundation/CMCC-CM/wiki/CMCC-Open-Issue)
 - [Make and store revisions in your personal repository (GitHub fork)](https://github.com/CMCC-Foundation/CMCC-CM/wiki/CMCC-Using-Forks)
-- [How to submit code and documentation changes](https://github.com/CMCC-Foundation/CMCC-CM/wiki/CMCC-Model-Changes-Using-Pull-Requests)
-- [How to remove old or unused branches](https://github.com/CMCC-Foundation/CMCC-CM/wiki/CAM-Development-Workflow-in-GitHub#how-to-remove-old-or-unused-branches)
+- [Submit code and documentation changes](https://github.com/CMCC-Foundation/CMCC-CM/wiki/CMCC-Model-Changes-Using-Pull-Requests)
+- [Remove old or unused branches](https://github.com/CMCC-Foundation/CMCC-CM/wiki/CMCC-Remove-Old-Branches.md)
 - [Code development with multiple repositories](https://github.com/CMCC-Foundation/CMCC-CM/wiki/Code-development-with-multiple-repositories)
 
 ## git and GitHub resources
