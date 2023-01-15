@@ -24,8 +24,8 @@ From the "Owner" dropdown, select your personal GitHub account (usually the firs
 
 # Clone your GitHub Fork
 
-% git clone https://github.com/<GitHub userid>/CAM
-% cd CAM
+% git clone https://github.com/<GitHub userid>/CMCC-CM
+% cd CMCC-CM
 % git remote add CMCC https://github.com/CMCC-Foundation/CMCC-CM
 % git fetch --tags CMCC
 ```
