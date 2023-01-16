@@ -40,7 +40,7 @@ This page contains the standard workflow for development and/or bug fixes for CM
         - Merge your branch up to the head of the destination branch
             - `git fetch --tags CMCC`
             - `git merge CMCC/CMCC-CM` (substitute base branch for CMCC-CM)
-        - Run tests one more time
+        - Run tests one more time. If you find any problems, you probably need to go back to step 5.
         - Apply the merge by hitting the "Merge" button, entering a commit message (suggestion; copy and paste the description box at the top of the PR), and hitting the green "Merge Now" button.
     - If you do not have write access to the repository, assign someone who does.
 
