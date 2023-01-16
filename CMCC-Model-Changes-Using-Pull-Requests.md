@@ -6,7 +6,7 @@ This page contains the standard workflow for development and/or bug fixes for CM
 
     - Go to your fork's GitHub page, and select the "Pull requests" tab:
 
-    [[workflow_images/CMCC_CM_PR.png]]
+    [[workflow_images/CMCC_CM_PR_tab.png]]
 
     - Create a new pull request using the "new pull request" button:
 
@@ -14,11 +14,11 @@ This page contains the standard workflow for development and/or bug fixes for CM
 
     - Set the "base repository" to "CMCC-Foundation/CMCC-CM", and the "base" to your branch to be modified (likely "cmcc-cm")
 
-    [[workflow_images/PR_option_base_square.png]]
+    [[workflow_images/CMCC_PR_option_base.png]]
 
     - Set the "head repository" to your CAM fork repo, and the "compare" to your newly created branch:
 
-    [[workflow_images/PR_option_head_square.png]]
+    [[workflow_images/CMCC_PR_option_head.png]]
 
     - If the phrase "Able to merge" is present, then select "create pull request":
 

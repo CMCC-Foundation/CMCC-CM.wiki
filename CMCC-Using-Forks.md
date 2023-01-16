@@ -23,7 +23,7 @@ From the "Owner" dropdown, select your personal GitHub account (usually the firs
 **Note**: If next to your account is "(fork already exists)", then you already have a fork. Even if this fork was originally created from an organization other than CMCC-Foundation, you can use it for your CMCC development work since you will still be able to open a pull request (PR) back to the CMCC-Foundation GitHub organization.
 
 # Clone your GitHub Fork
-
+```
 % git clone https://github.com/<GitHub userid>/CMCC-CM
 % cd CMCC-CM
 % git remote add CMCC https://github.com/CMCC-Foundation/CMCC-CM
