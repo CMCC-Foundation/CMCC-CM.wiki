@@ -1,7 +1,7 @@
 ## Contents
 
 1. [Clone the repository](#Clone-the-repository)
-2. [First-time setting of local Git environment](#First-time-setting-of--local-Git-environment)
+2. [First-time setting of local Git environment](#How-to-get-the-code#first-time-setting-of-local-git-environment)
 3. [Setup Github access authorizations](#Setup-Github-access-authorizations)
 
 *****
