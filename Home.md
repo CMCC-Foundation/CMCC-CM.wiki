@@ -2,6 +2,10 @@
 - [CMCC-CM Documentation](https://github.com/CMCC-Foundation/CMCC-CM/wiki/CMCC_CM-Model-Documentation)
 - [CMCC-CM Supported Configurations](https://github.com/CMCC-Foundation/CMCC-CM/wiki/CMCC_CM-Supported-Configurations)
 
+## Working with CMCC-CM
+
+- [How to get the code](How-to-get-the-code.md)
+
 ## CMCC-CM code development:
 This section contains the workflows to help anyone who is developing CMCC-CM or one of its component models. It is meant to be an aid to making any change to the CMCC-CM code, build method, or configuration.
 - [Opening an issue to document your problem or plans](https://github.com/CMCC-Foundation/CMCC-CM/wiki/CMCC-Open-Issue)
