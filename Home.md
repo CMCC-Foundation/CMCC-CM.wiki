@@ -4,7 +4,7 @@
 
 ## Working with CMCC-CM
 
-- [How to get the code](How-to-get-the-code.md)
+- [How to get the code](https://github.com/CMCC-Foundation/CMCC-CM/wiki/How-to-get-the-code.md)
 
 ## CMCC-CM code development:
 This section contains the workflows to help anyone who is developing CMCC-CM or one of its component models. It is meant to be an aid to making any change to the CMCC-CM code, build method, or configuration.
