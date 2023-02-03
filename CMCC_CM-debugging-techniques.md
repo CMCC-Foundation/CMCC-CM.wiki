@@ -28,7 +28,7 @@ The easiest way to change your compiler (when on a supported machine) is to crea
 
 `query_config --machines`
 
-and search for your particular machine's name, which should include a "compilers" line that lists all available compiler options. This command will be located in the same location as `create_newcase`.  Again, please note that these instructions will only work for machines where CMCC-CAM, [CESM](https://github.com/ESCOMP/CESM), or [CIME](https://github.com/ESMCI/cime) have been properly ported.
+and search for your particular machine's name, which should include a "compilers" line that lists all available compiler options. This command will be located in the same location as `create_newcase`.  Again, please note that these instructions will only work for machines where CMCC-CAM, [CMCC-CM](https://github.com/CMCC-Foundation/CMCC-CM), or [CIME](https://github.com/CMCC-Foundation/cime) have been properly ported.
 
 ### 3. Are your code changes being compiled?
 
