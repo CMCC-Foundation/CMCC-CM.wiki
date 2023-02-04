@@ -39,8 +39,6 @@ After checking out a new branch, always run `checkout_externals`:
 
 This will check out the correct version of all of the model's externals.
 
-More details on branch operation and development are given in the [Git tutorial](Git-tutorial.md) wiki.
-
 ## First-time setting of local Git environment
 
 If it is the first time you use git on a machine, now it's the right moment to setup your own details!
@@ -62,7 +60,7 @@ The best way to work with github is to setup access authentication via ssh key, 
 To associate private/public key pair to your github account go to the setting page "https://github.com/settings/keys":https://github.com/settings/keys
 NOTE: There is no need to generate a new ssh key for any machine where you want to clone the git repository. There is also no need to generate a ssh key if you already have one.
 
-+CREATE A NEW KEY PAIR+: A personal private/public key pair can be generated using the @ssh-keygen@ command +on the machine+ that will be used for working on the code.
+**CREATE A NEW KEY PAIR**: A personal private/public key pair can be generated using the @ssh-keygen@ command +on the machine+ that will be used for working on the code.
 
 ```
 
@@ -78,23 +76,12 @@ f6:61:a8:27:35:cf:4c:6d:13:22:70:cf:4c:c8:a0:23
 
 ```
 
-+USE AN EXISTING KEY+: simply copy your private key (rename it to something like id_rsa_github to avoid overwrite).
+**USE AN EXISTING KEY**: simply copy your private key (rename it to something like id_rsa_github to avoid overwrite).
 In case you have more than one identity, you must configure ssh to use the right identity to access github.com, by creating the file @.ssh/config@ with the following content and associating the private identity file that pairs with the public key you uploaded in your github account setting.
 
 ```
 
 Host github.com
 IdentityFile ~/.ssh/id_rsa_github
-
-```
-
-+*Note for ATHENA cluster*+: there is already an ssh key on athena that is used for accessing the computational nodes from the login node. The config file should be setup like in the following example to avoid issues
-
-```
-
-Host login1.cluster.net
-IdentityFile ~/.ssh/id_dsa
-Host github.com
-IdentityFile ~/.ssh/id_dsa_github
 
 ```
