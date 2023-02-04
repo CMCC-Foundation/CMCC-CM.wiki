@@ -32,7 +32,14 @@ To switch to the a specific branch use
 git  checkout <BRANCHNAME>
 ```
 
-More details on branch operation and development are given in the [[Git tutorial]] wiki.
+After checking out a new branch, always run `checkout_externals`:
+```
+./manage_externals/checkout_externals
+```
+
+This will check out the correct version of all of the model's externals.
+
+More details on branch operation and development are given in the [Git tutorial](Git-tutorial.md) wiki.
 
 ## First-time setting of local Git environment
 
